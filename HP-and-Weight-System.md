@@ -10,4 +10,15 @@ The speed is calculated from both the number of thrusters and the total weight o
 
 speed = 15 - ((total weight + 1000) / (750 * (thrusters + 1)))
 
-<span>test</span>
+Here we have provided a tool to do this calculation for you:
+<fieldset>
+  <legend>Input</legend>
+  <p>
+    <label>Total Weight</label>
+    <input type = "text" id = "totalWeight" value = "" />
+  </p>
+</fieldset>
+
+<script>
+
+</script>
