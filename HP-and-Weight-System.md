@@ -4,7 +4,7 @@ Each block is assigned a hp value. This value determines how good it is as armor
 
 You can find a spreadsheet with all of the hps and weights here: https://docs.google.com/spreadsheets/d/1TVoQJNEJDg_IemLu_Ob9IsdLiKhJJvDYBhhXdwmjW0w/edit#gid=0
 
-On a ship block hp works a bit differently. To promote better looking ships along with making it so you don't have to cover your ship in armor, all block hp is averaged on a ship and distributed between the blocks. For example, if 9 blocks on a ship have a hp of 1 and 1 block on the ship has a hp of 11, then while the ship is being flown each block will act like it has 2 hp because (9 * 1) + (1 * 11) = 20 and 20 / 10 = 2. This means that armor placed anywhere on a ship will increase the toughness of the entire ship.
+On a ship block hp works a bit differently. To promote better looking ships along with making it so you don't have to cover your ship in armor, all block hp is averaged on a ship and distributed between the blocks. For example, if 9 blocks on a ship have a hp of 1 and 1 block on the ship has a hp of 11, then while the ship is being flown each block will act like it has 2 hp because (9 * 1) + (1 * 11) = 20 and 20 / (9 + 1) = 2. This means that armor placed anywhere on a ship will increase the toughness of the entire ship.
 
 The speed is calculated from both the number of thrusters and the total weight of all of the blocks on a ship in the formula below:
 
