@@ -1,0 +1,1 @@
+Drills are useful machines that automatically clear out land so you don't have to. They're very easy to set up and use, and can make all the difference while clearing large amounts of land or mining.
