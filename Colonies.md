@@ -5,7 +5,8 @@ Colonies are StarQuest's custom version of a claiming plugin. It is very similar
 To create a colony, you must first have 50,000 credits. After that, you type /colony create colonyname, and then begin claiming the land you'd like to claim. Note, it is against the rules to make inappropriate colony names. It is also against the rules to parody other colony names in your own. For example, making a colony called EarthWatcher isn't allowed because that's a parody of the colony StarGazer.
 
 ## Membership
-You can invite whoever you'd like to your colony. To do so, type /colony invite playername. When you do this, have the player you invited type /colony join colonyname to join. Note, the colony name is case sensitive. You have to type StarGazer not stargazer in order to get the command correct. 
+You can invite whoever you'd like to your colony. To do so, type /colony invite playername. When you do this, have the player you invited type /colony join colonyname to join. Note, the colony name is case sensitive. You have to type StarGazer not stargazer in order to get the command correct.
+
 **Related Commands**
 * /colony invite playername
 * /colony uninvite playername
