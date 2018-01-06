@@ -13,6 +13,7 @@ Batteries are blocks that hold large amounts of energy created by generators.
 
 ## How to make a Battery
 A battery is a block crafted using 4 redstone dust, 4 iron ingots, and a redstone block. Here is the crafting grid image.
+
 ![Battery crafting grid image](https://i.imgur.com/NaA36vh.png)
 
 ## Using a Battery
