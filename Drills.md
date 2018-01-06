@@ -1,6 +1,7 @@
+# What are Drills?
 Drills are useful machines that automatically clear out land so you don't have to. They're very easy to set up and use, and can make all the difference while clearing large amounts of land or mining.
 
-# Materials
+## Materials
 * 4 wooden planks
 * 1 gold block
 * 1 chest
@@ -15,6 +16,6 @@ Here are 3 pictures showing a 3 part process to making your drill. Note, you hav
 ![](https://imgur.com/a/t2HKi)
 ![](https://imgur.com/a/r3P0Z)
 
-### Using the Drill
+## Using the Drill
 To use a drill you must first place the multiblock structure down in the correct way. You then must connect a generator to the drill module and pump energy into it. The drill will hold a maximum of 100k energy at a time. Then, you remove the generator piping if it is in the way and open the drill module GUI. Click the red block in the middle to turn it on, making it a green block and "Active". After that, the drill will move forward mining a 3x3 area. It will be stopped by water or lava, or if there isn't a block underneath the middle block of the drill structure. 
 
