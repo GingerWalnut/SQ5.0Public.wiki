@@ -7,7 +7,8 @@ Drills are useful machines that automatically clear out land so you don't have t
 * 1 chest
 * 1 drill module (4 redstone dust, 4 iron ingots, 1 iron block)
 
-![This is the crafting grid for the drill module.](https://imgur.com/a/e1P16)
+This is the crafting grid for the drill module.
+https://imgur.com/a/e1P16
 
 ## Building the Drill
 Here are 3 pictures showing a 3 part process to making your drill. Note, you have to be looking at the gold block from the front when you place on the drill module head.
