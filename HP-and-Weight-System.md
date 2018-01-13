@@ -8,4 +8,4 @@ On a ship block hp works a bit differently. To promote better looking ships alon
 
 The speed is calculated from both the number of thrusters and the total weight of all of the blocks on a ship in the formula below:
 
-speed = 26 - ((total weight + 1000) / (500 * (thrusters + 1)))
+speed = 26 - ((total weight + 5000) / (500 * (thrusters + 1)))
