@@ -1,7 +1,7 @@
 # What are Cryopods?
 Cryopods are multi-block structures that set a player's respawn point.
 ## How to make a Cryopod
-To get the materials needed to build a crypod type `/kit cryopod` in chat.
+To get the materials needed to build a cryopod type `/kit cryopod` in chat.
 
 A cryopod consists of - 16 Stone brick(or any other block), 8 Glass, 1 Sign, 1 Wooden Door(any type)
 
