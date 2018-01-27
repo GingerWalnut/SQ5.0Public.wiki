@@ -5,9 +5,9 @@ Quicklinks:
 
 [Dynmap link](http://starquest.spacebeaverstudios.com:8123/)
 
-[Lite Resource Pack (apply this first)](http://www.spacebeaverstudios.com/resources/resource-packs/sqlite)
+[Lite Resource Pack (Direct download link, apply this first)](http://www.spacebeaverstudios.com/resources/resource-packs/sqlite)
 
-[Resource Pack](http://www.spacebeaverstudios.com/resources/resource-packs/sqfull)
+[Resource Pack (Direct download link)](http://www.spacebeaverstudios.com/resources/resource-packs/sqfull)
 
 [Planet Resources](https://docs.google.com/spreadsheets/d/1irpFNVzpiNJQ9OgX_BWreOcmp_FIGXOvRiNdCkPw5oc/edit#gid=0)
 
