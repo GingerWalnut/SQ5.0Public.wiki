@@ -1,0 +1,1 @@
+Shields 100% protect from a small amount of damage. They have 750 health and regenerate 10 health per second while out of combat or if the shields are down. Once the shield health reaches 0%, they drop until the shields regenerate back up to 50% when they turn back on. They take up 3 module slots.
