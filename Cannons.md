@@ -17,7 +17,7 @@ Railguns are best used for attacking ships without shields. They deal 60 damage 
 
 
 **Energy Blaster:**
-Energy Blasters are best used for attacking ships with shields. they deal 22.5 damage to shields and 60 damage to blocks.
+Energy Blasters are best used for attacking ships with shields. they deal 22.5 damage to blocks and 60 damage to shields.
 * Crafting recipe: 4 Redstone, 1 Redstone Lamp, 3 Iron Ingots, 1 Piston
 
 
