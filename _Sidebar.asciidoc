@@ -1,1 +1,1 @@
-"HP And Weight System":https://github.com/GingerWalnut/SQ5.0Public/wiki/HP-and-Weight-System
+"HP And Weight System":https://github.com/GingerWalnut/SQ5.0Public/wiki/HP-and-Weight-System/
