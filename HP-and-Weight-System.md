@@ -13,3 +13,5 @@ speed = 26 - ((total weight + 5000) / (800 * (speed thrusters) + 500 * (thruster
 The acceleration is calculated from both the number of thrusters and the total weight of all of the blocks on a ship in the formula below:
 
 acceleration = (800 * (acceleration thrusters) + 500 * (thrusters + 1) + 200 * (speed thrusters)) / (total weight + 5000)
+
+The shift flying speed is calculated by multiplying the acceleration by 40. For example, if you have an acceleration of .2, you go at 8 bps while shift flying.
