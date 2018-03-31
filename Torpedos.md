@@ -1,1 +1,0 @@
-Torpedos deal a massive amount of damage in one shot. They only fire in a straight line however and have a cooldown of 5 seconds. They move at a speed of 20 blocks per second and deal 1250 damage to blocks and 312.5 damage to shields. You can fire all of them at once or one at a time by right clicking on the block to open the GUI. They take up 5 module slots.
